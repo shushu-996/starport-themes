@@ -13,31 +13,33 @@
         "name": "芙芙的手账",
         "variant": "轻量版",
         "file": "fufu/fufu-mini.stheme",
-        "bytes": 1033266,
-        "installed": 4809190,
-        "sha256": "75163fd5619af3a79fb2be301f92a5683008b83df5738f512fc80604e00c6bac",
-        "cssSha256": "382fe0563c4ddaa376aaf86a29a8ca45f5b8a42a69ff5dcc283330ee2bbf4722",
-        "version": "1.2",
+        "bytes": 1033971,
+        "installed": 4810951,
+        "sha256": "36f86c189b67dee85b7063f14813e455920e3e6afa4262418adb695c059bd7ef",
+        "cssSha256": "2c63407f035897bbcb87915a50d17e4a5fa5935b06b5f9a505f6abab68e9689a",
+        "version": "1.3",
         "previous": [
           "1d92685c3d2077f9c3b27e83a6788ae2fa7bebe65e0ae2906c630948c79ff3a3",
-          "9b348b450bb09801b17758e6c45ef92dfbdebc9ad6467f99fe227742c3432003"
+          "9b348b450bb09801b17758e6c45ef92dfbdebc9ad6467f99fe227742c3432003",
+          "382fe0563c4ddaa376aaf86a29a8ca45f5b8a42a69ff5dcc283330ee2bbf4722"
         ],
-        "changelog": "手机聊天区滚动条从 3px 调细至 2px，保留半透明手账配色。"
+        "changelog": "手机预设、世界书、正则、脚本、书架、设置和常用弹窗的纵向滚动条跟随手账配色，支持的浏览器中与正文一样细至 2px。"
       },
       {
         "name": "芙芙的手账",
         "variant": "清晰版",
         "file": "fufu/fufu-mobile.stheme",
-        "bytes": 1618347,
-        "installed": 7305426,
-        "sha256": "eedfaf51eb42eca32fd41c24dd0fa757c12e7faf0f908b085bffa8407e7f4562",
-        "cssSha256": "75df1e038e6d0901c1f2154aa0c0b43383c90a2817e8c26ecfef321b571f5908",
-        "version": "1.2",
+        "bytes": 1619080,
+        "installed": 7307187,
+        "sha256": "cf4dd261ae2d08e9da4f32013c5a3d9e11970cbae4a9b837b50a5d5c9becd7d7",
+        "cssSha256": "a71b148e3dd5bbbe69a5dfb512b81f4aa16d3386d1ac952ad9e6e0f9ebb8a31d",
+        "version": "1.3",
         "previous": [
           "ea288d4add14fd0b49dafcf149d12812ee539b2d425abe985bd6f6a8e9abce69",
-          "43ce725cc8aa609b330f9ec1663ae30dd78ce5ba776bb25c9990ec57c512ecb3"
+          "43ce725cc8aa609b330f9ec1663ae30dd78ce5ba776bb25c9990ec57c512ecb3",
+          "75df1e038e6d0901c1f2154aa0c0b43383c90a2817e8c26ecfef321b571f5908"
         ],
-        "changelog": "手机聊天区滚动条从 3px 调细至 2px，保留半透明手账配色。"
+        "changelog": "手机预设、世界书、正则、脚本、书架、设置和常用弹窗的纵向滚动条跟随手账配色，支持的浏览器中与正文一样细至 2px。"
       }
     ]
   }
