@@ -13,19 +13,29 @@
         "name": "芙芙的手账",
         "variant": "轻量版",
         "file": "fufu/fufu-mini.stheme",
-        "bytes": 1033088,
-        "installed": 4808455,
-        "sha256": "9d7b4b0178b1bd99ddcc182a9d4b315308af8fac8bd50b2b1ad0f4e082453a57",
-        "cssSha256": "1d92685c3d2077f9c3b27e83a6788ae2fa7bebe65e0ae2906c630948c79ff3a3"
+        "bytes": 1033269,
+        "installed": 4809190,
+        "sha256": "dd79716246cc627943134ed92556bf26c5368d1c45ef19066f21ef8951230905",
+        "cssSha256": "9b348b450bb09801b17758e6c45ef92dfbdebc9ad6467f99fe227742c3432003",
+        "version": "1.1",
+        "previous": [
+          "1d92685c3d2077f9c3b27e83a6788ae2fa7bebe65e0ae2906c630948c79ff3a3"
+        ],
+        "changelog": "手机聊天区滚动条改为半透明细线，跟随手账配色，去掉灰底和黑色描边。"
       },
       {
         "name": "芙芙的手账",
         "variant": "清晰版",
         "file": "fufu/fufu-mobile.stheme",
-        "bytes": 1618163,
-        "installed": 7304691,
-        "sha256": "0364b7d6111e8876e7f62d86eec7c0452aff2e75bbc5b2b23bc8321674c2da9b",
-        "cssSha256": "ea288d4add14fd0b49dafcf149d12812ee539b2d425abe985bd6f6a8e9abce69"
+        "bytes": 1618353,
+        "installed": 7305426,
+        "sha256": "702a7bc39bf5ac8e97bacf968f6ec2124bdc8de594d77b73ada55e919c8b0896",
+        "cssSha256": "43ce725cc8aa609b330f9ec1663ae30dd78ce5ba776bb25c9990ec57c512ecb3",
+        "version": "1.1",
+        "previous": [
+          "ea288d4add14fd0b49dafcf149d12812ee539b2d425abe985bd6f6a8e9abce69"
+        ],
+        "changelog": "手机聊天区滚动条改为半透明细线，跟随手账配色，去掉灰底和黑色描边。"
       }
     ]
   }
