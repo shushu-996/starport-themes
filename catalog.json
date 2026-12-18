@@ -20,15 +20,16 @@
           "dc46089ca80aef822eebdd90b5665a8dc7fa9d45c70bead26a0192de1e0596f3",
           "db88f2cb2e93f8b56b2b8767db4a0841eeceb06f7d92f020834ea2b114221c5a",
           "051c045b04147d76b1b6c2f2f8cd017da9c20136f70ac09b2ab3fc681cc4e411",
-          "43ebaa2326fbda283375dce00d4403892550ab7cbdc3582cea1812f6ae8072b1"
+          "43ebaa2326fbda283375dce00d4403892550ab7cbdc3582cea1812f6ae8072b1",
+          "bddc43d1662c756c2fe45105abbe8c6c035e4c2a325850e27dd7360fbf20b0d3"
         ],
-        "version": "2.0.1",
-        "file": "fufu/fufu-mini-v2-0-1.stheme",
-        "bytes": 4658662,
-        "installed": 7386004,
-        "sha256": "b159f7efe8fba8e842c44f11c7a27425ce4307d0b8220e4f2d2c283f0e1cb6d8",
-        "cssSha256": "bddc43d1662c756c2fe45105abbe8c6c035e4c2a325850e27dd7360fbf20b0d3",
-        "changelog": "手写字体和插画已随主题提供。配套星港测试版 344 可在搜索结果中显示模块插画，并修复找功能的图标裁切。请先更新星港。"
+        "version": "2.0.2",
+        "file": "fufu/fufu-mini-v2-0-2.stheme",
+        "bytes": 4513971,
+        "installed": 7345889,
+        "sha256": "9918a47f0636a87f18ceaa1dcc7c3594d88136be061193edeb96c6922792d2c1",
+        "cssSha256": "fb017696da141a99e8f221102c0463fc8a207333ef7b186acd4cdb75032c1adb",
+        "changelog": "重新编码矢量插画，减小下载体积，保留原有离线字体及两档画质。"
       },
       {
         "name": "芙芙的手账",
@@ -41,15 +42,16 @@
           "058507506f69076b1830740b9b4ade6080b5e4500cf983af68e58780fedf5778",
           "8eb8b5a591704bde1bdb2503e83c19fd3361706cb91fa7511d18e42ef26aa7d0",
           "06fd544ee141d8f112da861ec7bd2d8bc9ace9218eaa7b48eff5e9375c81043b",
-          "c3be420f822303c24396e104cd09a6d736b895d3023db3b632d3a6865772cbcf"
+          "c3be420f822303c24396e104cd09a6d736b895d3023db3b632d3a6865772cbcf",
+          "ab12ac120fcb21d7d1c4f92d9b19b3dff51ce6e3b2e164673a4a81478811ac53"
         ],
-        "version": "2.0.1",
-        "file": "fufu/fufu-mobile-v2-0-1.stheme",
-        "bytes": 5194423,
-        "installed": 8086716,
-        "sha256": "1f5a0e1ddc8c3b4eeaa7be472595fa959d7ca97d115fb5ee29cca8a24ffc6b3f",
-        "cssSha256": "ab12ac120fcb21d7d1c4f92d9b19b3dff51ce6e3b2e164673a4a81478811ac53",
-        "changelog": "手写字体和插画已随主题提供。配套星港测试版 344 可在搜索结果中显示模块插画，并修复找功能的图标裁切。请先更新星港。"
+        "version": "2.0.2",
+        "file": "fufu/fufu-mobile-v2-0-2.stheme",
+        "bytes": 5049719,
+        "installed": 8046601,
+        "sha256": "d040a7997f56f3277691d2cd86006802e723589fa3446eced33b96cf69ff038b",
+        "cssSha256": "3428af52daa09c7cd27ecbe72ed1847c39c5b391193b470a36d6a2354ba247d2",
+        "changelog": "重新编码矢量插画，减小下载体积，保留原有离线字体及两档画质。"
       }
     ],
     "paper": true,
