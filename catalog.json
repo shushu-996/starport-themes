@@ -12,35 +12,49 @@
       {
         "name": "芙芙的手账",
         "variant": "轻量版",
-        "file": "fufu/fufu-mini-v1-3.stheme",
-        "bytes": 1033971,
-        "installed": 4810951,
-        "sha256": "36f86c189b67dee85b7063f14813e455920e3e6afa4262418adb695c059bd7ef",
-        "cssSha256": "2c63407f035897bbcb87915a50d17e4a5fa5935b06b5f9a505f6abab68e9689a",
-        "version": "1.3",
         "previous": [
           "1d92685c3d2077f9c3b27e83a6788ae2fa7bebe65e0ae2906c630948c79ff3a3",
           "9b348b450bb09801b17758e6c45ef92dfbdebc9ad6467f99fe227742c3432003",
-          "382fe0563c4ddaa376aaf86a29a8ca45f5b8a42a69ff5dcc283330ee2bbf4722"
+          "382fe0563c4ddaa376aaf86a29a8ca45f5b8a42a69ff5dcc283330ee2bbf4722",
+          "2c63407f035897bbcb87915a50d17e4a5fa5935b06b5f9a505f6abab68e9689a",
+          "dc46089ca80aef822eebdd90b5665a8dc7fa9d45c70bead26a0192de1e0596f3",
+          "db88f2cb2e93f8b56b2b8767db4a0841eeceb06f7d92f020834ea2b114221c5a",
+          "051c045b04147d76b1b6c2f2f8cd017da9c20136f70ac09b2ab3fc681cc4e411",
+          "43ebaa2326fbda283375dce00d4403892550ab7cbdc3582cea1812f6ae8072b1"
         ],
-        "changelog": "手机预设、世界书、正则、脚本、书架、设置和常用弹窗的纵向滚动条跟随手账配色，支持的浏览器中与正文一样细至 2px。"
+        "version": "2.0.1",
+        "file": "fufu/fufu-mini-v2-0-1.stheme",
+        "bytes": 4658662,
+        "installed": 7386004,
+        "sha256": "b159f7efe8fba8e842c44f11c7a27425ce4307d0b8220e4f2d2c283f0e1cb6d8",
+        "cssSha256": "bddc43d1662c756c2fe45105abbe8c6c035e4c2a325850e27dd7360fbf20b0d3",
+        "changelog": "手写字体和插画已随主题提供。配套星港测试版 344 可在搜索结果中显示模块插画，并修复找功能的图标裁切。请先更新星港。"
       },
       {
         "name": "芙芙的手账",
         "variant": "清晰版",
-        "file": "fufu/fufu-mobile-v1-3.stheme",
-        "bytes": 1619080,
-        "installed": 7307187,
-        "sha256": "cf4dd261ae2d08e9da4f32013c5a3d9e11970cbae4a9b837b50a5d5c9becd7d7",
-        "cssSha256": "a71b148e3dd5bbbe69a5dfb512b81f4aa16d3386d1ac952ad9e6e0f9ebb8a31d",
-        "version": "1.3",
         "previous": [
           "ea288d4add14fd0b49dafcf149d12812ee539b2d425abe985bd6f6a8e9abce69",
           "43ce725cc8aa609b330f9ec1663ae30dd78ce5ba776bb25c9990ec57c512ecb3",
-          "75df1e038e6d0901c1f2154aa0c0b43383c90a2817e8c26ecfef321b571f5908"
+          "75df1e038e6d0901c1f2154aa0c0b43383c90a2817e8c26ecfef321b571f5908",
+          "a71b148e3dd5bbbe69a5dfb512b81f4aa16d3386d1ac952ad9e6e0f9ebb8a31d",
+          "058507506f69076b1830740b9b4ade6080b5e4500cf983af68e58780fedf5778",
+          "8eb8b5a591704bde1bdb2503e83c19fd3361706cb91fa7511d18e42ef26aa7d0",
+          "06fd544ee141d8f112da861ec7bd2d8bc9ace9218eaa7b48eff5e9375c81043b",
+          "c3be420f822303c24396e104cd09a6d736b895d3023db3b632d3a6865772cbcf"
         ],
-        "changelog": "手机预设、世界书、正则、脚本、书架、设置和常用弹窗的纵向滚动条跟随手账配色，支持的浏览器中与正文一样细至 2px。"
+        "version": "2.0.1",
+        "file": "fufu/fufu-mobile-v2-0-1.stheme",
+        "bytes": 5194423,
+        "installed": 8086716,
+        "sha256": "1f5a0e1ddc8c3b4eeaa7be472595fa959d7ca97d115fb5ee29cca8a24ffc6b3f",
+        "cssSha256": "ab12ac120fcb21d7d1c4f92d9b19b3dff51ce6e3b2e164673a4a81478811ac53",
+        "changelog": "手写字体和插画已随主题提供。配套星港测试版 344 可在搜索结果中显示模块插画，并修复找功能的图标裁切。请先更新星港。"
       }
-    ]
+    ],
+    "paper": true,
+    "paperId": "fufu",
+    "description": "手机、平板和电脑三栏。十二套纸色，内含手写字体。推荐星港测试版 344 或更新版本。",
+    "requiresPaperVersion": 2
   }
 ]
