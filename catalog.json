@@ -64,19 +64,19 @@
     "name": "星海来信",
     "requiresThreeColumns": true,
     "previews": [
-      "starletters/preview-1-v0-1-28.webp",
-      "starletters/preview-2-v0-1-28.webp"
+      "starletters/preview-1-v0-1-29.webp",
+      "starletters/preview-2-v0-1-29.webp"
     ],
     "variants": [
       {
         "name": "星海来信",
         "variant": "轻量版",
-        "file": "starletters/mini-v0-1-28.stheme",
-        "bytes": 4576679,
-        "installed": 8251052,
-        "sha256": "ce6a02066a4f406826f51c56ea8356fefdc7b4e4f44cd87894aeb8872fbdc47a",
-        "cssSha256": "4f1bd683fdf31a9a23e30a53fc096b8fa6f21d731a5843e7a874c697d7495bec",
-        "version": "0.1.28",
+        "file": "starletters/mini-v0-1-29.stheme",
+        "bytes": 4576977,
+        "installed": 8250358,
+        "sha256": "5cabf7a2294aeabd743dff867d1d2eb46f45c1f1c949a64a82aeba99d5108ed6",
+        "cssSha256": "65b2bc77361bea02b585a20c61c109fa26a99744fcd7203da2388c1dddf6511c",
+        "version": "0.1.29",
         "previous": [
           "1a7d47eda2fbc2fbafb8fe79dafe67b3f46b94cf5b503c4a26700eff855d0650",
           "b7bac77b3064ea6fd0f26b941926272a93c8e1871501b34ba99caf53201849da",
@@ -105,9 +105,10 @@
           "c89d33117df6f3739c2da30d4451c32aea1f109550b0852fbeb6b5b18451e8e1",
           "5f12572e1c6b406d9845978a2d222c1b671438eb72406377f48609225e413d45",
           "685f759323a12c0da00efc03c897b8392582e7385a4ad15b15685aedf0514abc",
-          "19e334a70cad338c848b03b2f3f18ccf200d9582d2beae639f3579904b714f2b"
+          "19e334a70cad338c848b03b2f3f18ccf200d9582d2beae639f3579904b714f2b",
+          "4f1bd683fdf31a9a23e30a53fc096b8fa6f21d731a5843e7a874c697d7495bec"
         ],
-        "changelog": "今日选卡换上星幕与金线拱形卡，选中卡片高亮显示。暖黑夜与深海夜分别统一面板和阅读区底色。修正电脑书架排序、标签菜单遮挡，拓宽书架与星航台夜景，将星航台入口移到左上角，柔化聊天月夜图边缘。"
+        "changelog": "补齐电脑端的成功、错误、警告和信息通知插画，与手机共用同一套样式。修复弹窗输入框和下拉箭头，给长报错和操作按钮留出空间。"
       }
     ],
     "paper": true,
