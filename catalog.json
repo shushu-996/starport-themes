@@ -21,15 +21,16 @@
           "db88f2cb2e93f8b56b2b8767db4a0841eeceb06f7d92f020834ea2b114221c5a",
           "051c045b04147d76b1b6c2f2f8cd017da9c20136f70ac09b2ab3fc681cc4e411",
           "43ebaa2326fbda283375dce00d4403892550ab7cbdc3582cea1812f6ae8072b1",
-          "bddc43d1662c756c2fe45105abbe8c6c035e4c2a325850e27dd7360fbf20b0d3"
+          "bddc43d1662c756c2fe45105abbe8c6c035e4c2a325850e27dd7360fbf20b0d3",
+          "fb017696da141a99e8f221102c0463fc8a207333ef7b186acd4cdb75032c1adb"
         ],
-        "version": "2.0.2",
-        "file": "fufu/fufu-mini-v2-0-2.stheme",
-        "bytes": 4513971,
-        "installed": 7345889,
-        "sha256": "9918a47f0636a87f18ceaa1dcc7c3594d88136be061193edeb96c6922792d2c1",
-        "cssSha256": "fb017696da141a99e8f221102c0463fc8a207333ef7b186acd4cdb75032c1adb",
-        "changelog": "重新编码矢量插画，减小下载体积，保留原有离线字体及两档画质。"
+        "version": "2.0.3",
+        "file": "fufu/fufu-mini-v2-0-3.stheme",
+        "bytes": 4524495,
+        "installed": 7427402,
+        "sha256": "4221efe617575746590295c006f43713c7b1efa094f45381c7be885ca733ce9d",
+        "cssSha256": "6241a0b5c811d3740c20a3823caba1ed05b160885b2fbaa71c40f6d768023f3c",
+        "changelog": "新增暖黑夜，保留深海和暮紫。三种夜色各自适配纸纹、书架和菜单。字体、字号和配色跟随星港调节器。旧版星港仍可使用原来的十二色。"
       },
       {
         "name": "芙芙的手账",
@@ -43,20 +44,21 @@
           "8eb8b5a591704bde1bdb2503e83c19fd3361706cb91fa7511d18e42ef26aa7d0",
           "06fd544ee141d8f112da861ec7bd2d8bc9ace9218eaa7b48eff5e9375c81043b",
           "c3be420f822303c24396e104cd09a6d736b895d3023db3b632d3a6865772cbcf",
-          "ab12ac120fcb21d7d1c4f92d9b19b3dff51ce6e3b2e164673a4a81478811ac53"
+          "ab12ac120fcb21d7d1c4f92d9b19b3dff51ce6e3b2e164673a4a81478811ac53",
+          "3428af52daa09c7cd27ecbe72ed1847c39c5b391193b470a36d6a2354ba247d2"
         ],
-        "version": "2.0.2",
-        "file": "fufu/fufu-mobile-v2-0-2.stheme",
-        "bytes": 5049719,
-        "installed": 8046601,
-        "sha256": "d040a7997f56f3277691d2cd86006802e723589fa3446eced33b96cf69ff038b",
-        "cssSha256": "3428af52daa09c7cd27ecbe72ed1847c39c5b391193b470a36d6a2354ba247d2",
-        "changelog": "重新编码矢量插画，减小下载体积，保留原有离线字体及两档画质。"
+        "version": "2.0.3",
+        "file": "fufu/fufu-mobile-v2-0-3.stheme",
+        "bytes": 5060245,
+        "installed": 8128114,
+        "sha256": "3f370ca90d6be9643ee4b8dabafa0d3a335af37cd7a2956f397d55228c2aee3b",
+        "cssSha256": "07cb57f0d44778e948506c75addada1ef5095033addf585d00ad7b0829d8b869",
+        "changelog": "新增暖黑夜，保留深海和暮紫。三种夜色各自适配纸纹、书架和菜单。字体、字号和配色跟随星港调节器。旧版星港仍可使用原来的十二色。"
       }
     ],
     "paper": true,
     "paperId": "fufu",
-    "description": "手机、平板和电脑三栏。十二套纸色，内含手写字体。推荐星港测试版 344 或更新版本。",
+    "description": "支持手机、平板和电脑三栏。内含手写字体，可在星港调整字体、字号和颜色。星港测试版 394 起可选第十三套纸色暖黑夜。",
     "requiresPaperVersion": 2
   },
   {
@@ -64,19 +66,19 @@
     "name": "星海来信",
     "requiresThreeColumns": true,
     "previews": [
-      "starletters/preview-1-v0-1-29.webp",
-      "starletters/preview-2-v0-1-29.webp"
+      "starletters/preview-1-v0-1-30.webp",
+      "starletters/preview-2-v0-1-30.webp"
     ],
     "variants": [
       {
         "name": "星海来信",
         "variant": "轻量版",
-        "file": "starletters/mini-v0-1-29.stheme",
-        "bytes": 4576977,
-        "installed": 8250358,
-        "sha256": "5cabf7a2294aeabd743dff867d1d2eb46f45c1f1c949a64a82aeba99d5108ed6",
-        "cssSha256": "65b2bc77361bea02b585a20c61c109fa26a99744fcd7203da2388c1dddf6511c",
-        "version": "0.1.29",
+        "file": "starletters/mini-v0-1-30.stheme",
+        "bytes": 4837889,
+        "installed": 8215792,
+        "sha256": "94fbd4ef5175b78f4e8e0c1aeb3f4dd9e79a181d37cbabefbb0486b0e6b35515",
+        "cssSha256": "56073036e5fa534a04435e7067ef527f75e872c66ba23fb56c959824b2de66b6",
+        "version": "0.1.30",
         "previous": [
           "1a7d47eda2fbc2fbafb8fe79dafe67b3f46b94cf5b503c4a26700eff855d0650",
           "b7bac77b3064ea6fd0f26b941926272a93c8e1871501b34ba99caf53201849da",
@@ -106,9 +108,10 @@
           "5f12572e1c6b406d9845978a2d222c1b671438eb72406377f48609225e413d45",
           "685f759323a12c0da00efc03c897b8392582e7385a4ad15b15685aedf0514abc",
           "19e334a70cad338c848b03b2f3f18ccf200d9582d2beae639f3579904b714f2b",
-          "4f1bd683fdf31a9a23e30a53fc096b8fa6f21d731a5843e7a874c697d7495bec"
+          "4f1bd683fdf31a9a23e30a53fc096b8fa6f21d731a5843e7a874c697d7495bec",
+          "65b2bc77361bea02b585a20c61c109fa26a99744fcd7203da2388c1dddf6511c"
         ],
-        "changelog": "补齐电脑端的成功、错误、警告和信息通知插画，与手机共用同一套样式。修复弹窗输入框和下拉箭头，给长报错和操作按钮留出空间。"
+        "changelog": "十二套纸色统一应用到聊天、书架、星航台、抽屉和弹窗，浅昼使用纯白底。字号、字体与文字配色跟随星港的设置。电脑夜景重排，接回头像星线，补上今日选卡的无图牌背。"
       }
     ],
     "paper": true,
