@@ -12,35 +12,119 @@
       {
         "name": "芙芙的手账",
         "variant": "轻量版",
-        "file": "fufu/fufu-mini-v1-3.stheme",
-        "bytes": 1033971,
-        "installed": 4810951,
-        "sha256": "36f86c189b67dee85b7063f14813e455920e3e6afa4262418adb695c059bd7ef",
-        "cssSha256": "2c63407f035897bbcb87915a50d17e4a5fa5935b06b5f9a505f6abab68e9689a",
-        "version": "1.3",
         "previous": [
           "1d92685c3d2077f9c3b27e83a6788ae2fa7bebe65e0ae2906c630948c79ff3a3",
           "9b348b450bb09801b17758e6c45ef92dfbdebc9ad6467f99fe227742c3432003",
-          "382fe0563c4ddaa376aaf86a29a8ca45f5b8a42a69ff5dcc283330ee2bbf4722"
+          "382fe0563c4ddaa376aaf86a29a8ca45f5b8a42a69ff5dcc283330ee2bbf4722",
+          "2c63407f035897bbcb87915a50d17e4a5fa5935b06b5f9a505f6abab68e9689a",
+          "dc46089ca80aef822eebdd90b5665a8dc7fa9d45c70bead26a0192de1e0596f3",
+          "db88f2cb2e93f8b56b2b8767db4a0841eeceb06f7d92f020834ea2b114221c5a",
+          "051c045b04147d76b1b6c2f2f8cd017da9c20136f70ac09b2ab3fc681cc4e411",
+          "43ebaa2326fbda283375dce00d4403892550ab7cbdc3582cea1812f6ae8072b1",
+          "bddc43d1662c756c2fe45105abbe8c6c035e4c2a325850e27dd7360fbf20b0d3",
+          "fb017696da141a99e8f221102c0463fc8a207333ef7b186acd4cdb75032c1adb",
+          "6241a0b5c811d3740c20a3823caba1ed05b160885b2fbaa71c40f6d768023f3c"
         ],
-        "changelog": "手机预设、世界书、正则、脚本、书架、设置和常用弹窗的纵向滚动条跟随手账配色，支持的浏览器中与正文一样细至 2px。"
+        "version": "2.0.4",
+        "file": "fufu/fufu-mini-v2-0-4.stheme",
+        "bytes": 1512611,
+        "installed": 3139247,
+        "sha256": "8c315ef6232ceac46a4ecdd5f7b90ad12c5087fd09a6ce0a8dacc22289935ff0",
+        "cssSha256": "d5a35f793ca1d6da0dfbd77225e06fc86ab6811c82dc5b0bbd9522e599e6c67f",
+        "changelog": "请先升级星港至 3.7.0 或更高版本。轻量版移除内嵌字库，优先使用星港选定的字体，未指定时使用系统字体。保留原有插画、十三种纸色和排版调节。"
       },
       {
         "name": "芙芙的手账",
         "variant": "清晰版",
-        "file": "fufu/fufu-mobile-v1-3.stheme",
-        "bytes": 1619080,
-        "installed": 7307187,
-        "sha256": "cf4dd261ae2d08e9da4f32013c5a3d9e11970cbae4a9b837b50a5d5c9becd7d7",
-        "cssSha256": "a71b148e3dd5bbbe69a5dfb512b81f4aa16d3386d1ac952ad9e6e0f9ebb8a31d",
-        "version": "1.3",
         "previous": [
           "ea288d4add14fd0b49dafcf149d12812ee539b2d425abe985bd6f6a8e9abce69",
           "43ce725cc8aa609b330f9ec1663ae30dd78ce5ba776bb25c9990ec57c512ecb3",
-          "75df1e038e6d0901c1f2154aa0c0b43383c90a2817e8c26ecfef321b571f5908"
+          "75df1e038e6d0901c1f2154aa0c0b43383c90a2817e8c26ecfef321b571f5908",
+          "a71b148e3dd5bbbe69a5dfb512b81f4aa16d3386d1ac952ad9e6e0f9ebb8a31d",
+          "058507506f69076b1830740b9b4ade6080b5e4500cf983af68e58780fedf5778",
+          "8eb8b5a591704bde1bdb2503e83c19fd3361706cb91fa7511d18e42ef26aa7d0",
+          "06fd544ee141d8f112da861ec7bd2d8bc9ace9218eaa7b48eff5e9375c81043b",
+          "c3be420f822303c24396e104cd09a6d736b895d3023db3b632d3a6865772cbcf",
+          "ab12ac120fcb21d7d1c4f92d9b19b3dff51ce6e3b2e164673a4a81478811ac53",
+          "3428af52daa09c7cd27ecbe72ed1847c39c5b391193b470a36d6a2354ba247d2",
+          "07cb57f0d44778e948506c75addada1ef5095033addf585d00ad7b0829d8b869"
         ],
-        "changelog": "手机预设、世界书、正则、脚本、书架、设置和常用弹窗的纵向滚动条跟随手账配色，支持的浏览器中与正文一样细至 2px。"
+        "version": "2.0.4",
+        "file": "fufu/fufu-mobile-v2-0-4.stheme",
+        "bytes": 5047865,
+        "installed": 7809388,
+        "sha256": "c5be9095623373d957776ae9208ba162d654de4e1c7856f661ab4244e97dc81e",
+        "cssSha256": "bbb2b0afdfcf784bc6d99d6b291cc404a25fd622fc9978de148adc44fec4a17d",
+        "changelog": "请先升级星港至 3.7.0 或更高版本。清晰版保留完整离线手写字体与原有高清插画。精简矢量图的编码，字体、字号与纸色继续跟随星港设置。"
       }
-    ]
+    ],
+    "paper": true,
+    "paperId": "fufu",
+    "description": "启用前必须更新到最新版。手机、平板和电脑三栏共用。轻量版跟随星港或系统字体，清晰版另含完整离线手写字体。两档均可调整字体、字号和配色。",
+    "requiresPaperVersion": 2
+  },
+  {
+    "id": "starletters",
+    "name": "星海来信",
+    "requiresThreeColumns": true,
+    "previews": [
+      "starletters/preview-1-v0-1-36.webp",
+      "starletters/preview-2-v0-1-36.webp"
+    ],
+    "variants": [
+      {
+        "name": "星海来信",
+        "variant": "轻量版",
+        "file": "starletters/mini-v0-1-36.stheme",
+        "bytes": 3178146,
+        "installed": 6057128,
+        "sha256": "05d6a075497ea3827ea69ffd59322b14f1d308c303c42d16d38a611e5406fb91",
+        "cssSha256": "6d8566f69b16f6e3f5cda1a3d4d7d4cb147b172cb2ec0a0011b8f6f90185ded4",
+        "version": "0.1.36",
+        "previous": [
+          "1a7d47eda2fbc2fbafb8fe79dafe67b3f46b94cf5b503c4a26700eff855d0650",
+          "b7bac77b3064ea6fd0f26b941926272a93c8e1871501b34ba99caf53201849da",
+          "134bdd5000620eab9e6234e552e2c09ace665580460b78dab8c03511fcd99136",
+          "1a150e9911f0ca7b18e78064489e13830bb7bbaecf1530872182f1b4022b65c2",
+          "999f9d8d02d1fd301d6953536c5daead57c41713d8958ae59940fea4f5de5ce4",
+          "a9abe0f10121a8b388a6877143886ac1f7a14edf99b285f57e473d440bf66ada",
+          "06c92d7c02c67fd95ccf2ad952b97968040f2fb853678e98e37be5d7f4ade8f3",
+          "a5332b39028b7d31ff7da798bfa835a89e049353aa560dbb646c6acf2d60d133",
+          "d8b44c52302fa2b802d647fd9a4ebb69cabf18b2106706767c729d9dde74eb9c",
+          "39ba894583612ac84e7bce5d0c9541009c9e9f994b58c4c1602b4d892c044434",
+          "617eb4c5aedf3dccae49e1d9a6f0585603a26f8ebbbcc2177fb12d1db8537503",
+          "2f7130952f7581b8e352e00b192f61e0057caf83955b6d934ac51011b52560a7",
+          "c87d12ffa9273e18f33e1f112b8ddc6da65759d1a35052e3e7b7ccb944c1e1c5",
+          "f8ca5e1f154e6b37ac6447ce3bc1f8415918de9aa308f6c742bd3347660e7587",
+          "afd24732a105d79881282ceae5511b08ece7e17f0ddb80ed58c8ebc1fc0ab0ae",
+          "aa405afbdc09ee626bcbed54f44bdf4cc5bb7a98a687c195dda65a944c12803e",
+          "bc4313a141a02ad761c7bbc359ad3c6b3187d930469689b6ff1ac071aae27471",
+          "4a26fbe4127fa4f119612cc455d35df89bbaff0e87fef2cbecf9818bef421c8e",
+          "f9859aff2d34c25210c97392c78ac639c8591321e4410b4f954cf285d9f9dbea",
+          "113d6747a88359e70015ea42f835f054191d8f41fb7211a7ff17eb2073cbc987",
+          "f587fe624d71a772fcb05619f5f9f852871fb337c0f44437a8b3f535d2cc3b96",
+          "60419b1daa56429e1a480539f376b30b97ffe00b1d86b5ee75926d381f4fc1d1",
+          "808f1c3bde819b826fc50664a4954b0fb47576df08b5ffc852d7c44187286bb1",
+          "b01b481778bfcbb82b7f208c4dcce2ab8579aaa436d782d446eb038c89570154",
+          "c89d33117df6f3739c2da30d4451c32aea1f109550b0852fbeb6b5b18451e8e1",
+          "5f12572e1c6b406d9845978a2d222c1b671438eb72406377f48609225e413d45",
+          "685f759323a12c0da00efc03c897b8392582e7385a4ad15b15685aedf0514abc",
+          "19e334a70cad338c848b03b2f3f18ccf200d9582d2beae639f3579904b714f2b",
+          "4f1bd683fdf31a9a23e30a53fc096b8fa6f21d731a5843e7a874c697d7495bec",
+          "65b2bc77361bea02b585a20c61c109fa26a99744fcd7203da2388c1dddf6511c",
+          "56073036e5fa534a04435e7067ef527f75e872c66ba23fb56c959824b2de66b6",
+          "e4fbbd235e7a83b34d73c6946177ff8bd6e56064058c69ebbc5728cbae56d98e",
+          "2b16938e06356cad44b7305f3f9d4924d5a335615a857a0887ef5f981e2d13d0",
+          "3953c04afc3f67527c737c9f87ba8602a5b190f4f49c0b4b50866e56085d9e1e",
+          "400d7f0cb293b5010fcc16ccb980bd703430df4b826826d65230e47edbffb278",
+          "d5a9d82ae3253370233eb703f5a43a8ed61a137b5f8a4122ea089d9f4f37fd53"
+        ],
+        "changelog": "请先升级星港至 3.7.0 或更高版本。首次使用默认「浅昼」，保留已选配色。日间推荐浅昼、海盐、霜雾和月影，夜间推荐暖黑夜和深海夜。"
+      }
+    ],
+    "paper": true,
+    "paperId": "starletters",
+    "requiresPaperVersion": 2,
+    "description": "官方推荐配色｜日间默认「浅昼」，白纸蓝墨。喜欢浅蓝色调，也推荐「海盐」「霜雾」「月影」。夜间推荐「暖黑夜」和「深海夜」。适用于手机和电脑三栏模式。正文按需加载朱雀仿宋，离线缺字回退本机字体。"
   }
 ]
