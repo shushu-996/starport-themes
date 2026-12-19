@@ -58,5 +58,60 @@
     "paperId": "fufu",
     "description": "手机、平板和电脑三栏。十二套纸色，内含手写字体。推荐星港测试版 344 或更新版本。",
     "requiresPaperVersion": 2
+  },
+  {
+    "id": "starletters",
+    "name": "星海来信",
+    "requiresThreeColumns": true,
+    "previews": [
+      "starletters/preview-1-v0-1-27.webp",
+      "starletters/preview-2-v0-1-27.webp"
+    ],
+    "variants": [
+      {
+        "name": "星海来信",
+        "variant": "轻量版",
+        "file": "starletters/mini-v0-1-27.stheme",
+        "bytes": 4571267,
+        "installed": 8212670,
+        "sha256": "69e88496f0be4d56b62ba70bf5cd6405db555ff63057b22837b195e6b57e1968",
+        "cssSha256": "19e334a70cad338c848b03b2f3f18ccf200d9582d2beae639f3579904b714f2b",
+        "version": "0.1.27",
+        "previous": [
+          "1a7d47eda2fbc2fbafb8fe79dafe67b3f46b94cf5b503c4a26700eff855d0650",
+          "b7bac77b3064ea6fd0f26b941926272a93c8e1871501b34ba99caf53201849da",
+          "134bdd5000620eab9e6234e552e2c09ace665580460b78dab8c03511fcd99136",
+          "1a150e9911f0ca7b18e78064489e13830bb7bbaecf1530872182f1b4022b65c2",
+          "999f9d8d02d1fd301d6953536c5daead57c41713d8958ae59940fea4f5de5ce4",
+          "a9abe0f10121a8b388a6877143886ac1f7a14edf99b285f57e473d440bf66ada",
+          "06c92d7c02c67fd95ccf2ad952b97968040f2fb853678e98e37be5d7f4ade8f3",
+          "a5332b39028b7d31ff7da798bfa835a89e049353aa560dbb646c6acf2d60d133",
+          "d8b44c52302fa2b802d647fd9a4ebb69cabf18b2106706767c729d9dde74eb9c",
+          "39ba894583612ac84e7bce5d0c9541009c9e9f994b58c4c1602b4d892c044434",
+          "617eb4c5aedf3dccae49e1d9a6f0585603a26f8ebbbcc2177fb12d1db8537503",
+          "2f7130952f7581b8e352e00b192f61e0057caf83955b6d934ac51011b52560a7",
+          "c87d12ffa9273e18f33e1f112b8ddc6da65759d1a35052e3e7b7ccb944c1e1c5",
+          "f8ca5e1f154e6b37ac6447ce3bc1f8415918de9aa308f6c742bd3347660e7587",
+          "afd24732a105d79881282ceae5511b08ece7e17f0ddb80ed58c8ebc1fc0ab0ae",
+          "aa405afbdc09ee626bcbed54f44bdf4cc5bb7a98a687c195dda65a944c12803e",
+          "bc4313a141a02ad761c7bbc359ad3c6b3187d930469689b6ff1ac071aae27471",
+          "4a26fbe4127fa4f119612cc455d35df89bbaff0e87fef2cbecf9818bef421c8e",
+          "f9859aff2d34c25210c97392c78ac639c8591321e4410b4f954cf285d9f9dbea",
+          "113d6747a88359e70015ea42f835f054191d8f41fb7211a7ff17eb2073cbc987",
+          "f587fe624d71a772fcb05619f5f9f852871fb337c0f44437a8b3f535d2cc3b96",
+          "60419b1daa56429e1a480539f376b30b97ffe00b1d86b5ee75926d381f4fc1d1",
+          "808f1c3bde819b826fc50664a4954b0fb47576df08b5ffc852d7c44187286bb1",
+          "b01b481778bfcbb82b7f208c4dcce2ab8579aaa436d782d446eb038c89570154",
+          "c89d33117df6f3739c2da30d4451c32aea1f109550b0852fbeb6b5b18451e8e1",
+          "5f12572e1c6b406d9845978a2d222c1b671438eb72406377f48609225e413d45",
+          "685f759323a12c0da00efc03c897b8392582e7385a4ad15b15685aedf0514abc"
+        ],
+        "changelog": "日间插画更新为暮霞月港、花园星航台和日出藏书室。桌面书架分区显示，保留花枝、书页和日轮的比例。"
+      }
+    ],
+    "paper": true,
+    "paperId": "starletters",
+    "requiresPaperVersion": 2,
+    "description": "手机与电脑三栏试用。默认暖黑夜，可在调色里切换深海夜和日间配色。正文按需加载霞鹜文楷 Lite 字体分片，离线缺字回退宋体。"
   }
 ]
