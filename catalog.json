@@ -68,19 +68,19 @@
     "name": "星海来信",
     "requiresThreeColumns": true,
     "previews": [
-      "starletters/preview-1-v0-1-35.webp",
-      "starletters/preview-2-v0-1-35.webp"
+      "starletters/preview-1-v0-1-36.webp",
+      "starletters/preview-2-v0-1-36.webp"
     ],
     "variants": [
       {
         "name": "星海来信",
         "variant": "轻量版",
-        "file": "starletters/mini-v0-1-35.stheme",
-        "bytes": 3178215,
-        "installed": 6060116,
-        "sha256": "ac8737948ff35a1f4e18aff9e4a956e92774291976bcef43d4165ffab07d0920",
-        "cssSha256": "d5a9d82ae3253370233eb703f5a43a8ed61a137b5f8a4122ea089d9f4f37fd53",
-        "version": "0.1.35",
+        "file": "starletters/mini-v0-1-36.stheme",
+        "bytes": 3178146,
+        "installed": 6057128,
+        "sha256": "05d6a075497ea3827ea69ffd59322b14f1d308c303c42d16d38a611e5406fb91",
+        "cssSha256": "6d8566f69b16f6e3f5cda1a3d4d7d4cb147b172cb2ec0a0011b8f6f90185ded4",
+        "version": "0.1.36",
         "previous": [
           "1a7d47eda2fbc2fbafb8fe79dafe67b3f46b94cf5b503c4a26700eff855d0650",
           "b7bac77b3064ea6fd0f26b941926272a93c8e1871501b34ba99caf53201849da",
@@ -116,9 +116,10 @@
           "e4fbbd235e7a83b34d73c6946177ff8bd6e56064058c69ebbc5728cbae56d98e",
           "2b16938e06356cad44b7305f3f9d4924d5a335615a857a0887ef5f981e2d13d0",
           "3953c04afc3f67527c737c9f87ba8602a5b190f4f49c0b4b50866e56085d9e1e",
-          "400d7f0cb293b5010fcc16ccb980bd703430df4b826826d65230e47edbffb278"
+          "400d7f0cb293b5010fcc16ccb980bd703430df4b826826d65230e47edbffb278",
+          "d5a9d82ae3253370233eb703f5a43a8ed61a137b5f8a4122ea089d9f4f37fd53"
         ],
-        "changelog": "修复切换日间纸色后，角色书架顶图、滚动顶栏、侧栏水波和信笺插画边缘露白的问题。"
+        "changelog": "书架中缝的月亮和行星改用透明底，十二种配色都透出当前纸色。收窄中缝金线，避免滑动时压住角色封面。"
       }
     ],
     "paper": true,
